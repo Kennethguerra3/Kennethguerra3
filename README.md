@@ -1,7 +1,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg"/>
   <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg"/>
-  <img src="./assets/header-light.svg" width="100%" alt="Jhon Guerra, Analista de Business Intelligence e Inteligencia Comercial en Lima, Perú. Más de 15 000 negocios geolocalizados, 5 productos en producción, 65 despliegues en Railway, inicio en analítica comercial en 2010"/>
+  <img src="./assets/header-light.svg" width="100%" alt="Kenneth Guerra, Analista de Business Intelligence e Inteligencia Comercial en Lima, Perú. Más de 15 000 negocios geolocalizados, 5 productos en producción, 65 despliegues en Railway, inicio en analítica comercial en 2010"/>
 </picture>
 
 <p><a href="https://www.linkedin.com/in/kennethguerras">LinkedIn</a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="mailto:kenneth.guerra@outlook.com">Correo</a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://l.resumlo.com/meeting">Agendar 30 minutos</a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://x.com/JhonkGuerra">X</a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://l.resumlo.com/jhonguerra">Todos mis enlaces</a></p>
