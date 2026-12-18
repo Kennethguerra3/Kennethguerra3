@@ -1,6 +1,6 @@
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/header-movil.svg"/>
-  <img src="./assets/header-dark.svg" width="100%" alt="Kenneth Guerra, analista de BI en Lima, Perú. Tu operación ya tiene los datos. Yo hago que se entiendan de un vistazo. 230 000 comercios geocodificados en el Perú. BI desde 2010 en minería, FMCG, retail y distribución. Al lado, un mapa del Perú donde cada punto representa 1 000 comercios; la ubicación es ilustrativa"/>
+  <img src="./assets/header-dark.svg" width="100%" alt="Kenneth Guerra: datos, BI y software para empresas. Tu operación ya tiene los datos. Yo hago que se entiendan de un vistazo. 230 000 comercios geocodificados en el Perú. BI desde 2010 en minería, FMCG, retail y distribución. Al lado, un mapa del Perú donde cada punto representa 1 000 comercios; la ubicación es ilustrativa"/>
 </picture>
 
 <p>
@@ -12,41 +12,41 @@
 
 ## Casos que puedes abrir y usar
 
-Un tablero de Power BI con datos públicos y una simulación 3D con datos de muestra.
+Un dashboard de Power BI con datos públicos y una simulación 3D con datos de muestra.
 
 <table>
 <tr>
 <td width="50%" valign="top"><a href="https://kennethguerra3.github.io/casos/mantenimiento-minero-3d/"><img src="./assets/caso-mantenimiento-minero-3d.webp" width="100%" alt="Flota minera en 3D con datos de muestra: la cámara recorre perforadoras y un cargador y abre la ficha de un equipo con la vida útil del componente"/></a>
 <h3><a href="https://kennethguerra3.github.io/casos/mantenimiento-minero-3d/">Mantenimiento minero en 3D</a></h3>
-<b>Problema.</b> El tablero tenía los indicadores, pero no mostraba cada equipo en su lugar ni en qué condición estaba.<br/><br/>
+<b>Problema.</b> El dashboard tenía los indicadores, pero no mostraba cada equipo en su lugar ni en qué condición estaba.<br/><br/>
 <b>Qué construí.</b> Un visual propio de Power BI que recorre en 3D la flota, la planta y las bombas, y simula qué equipo pasaría a crítico.<br/><br/>
 <b>Comprobación.</b> 150 componentes, 148 puntos de medición y 11 bombas comparados con el modelo, sin diferencias.</td>
 <td width="50%" valign="top"><a href="https://kennethguerra3.github.io/casos/riesgos-peru-3d/"><img src="./assets/caso-riesgos-peru-3d.webp" width="100%" alt="Mapa 3D del Perú donde aparecen, año por año desde 1960, los sismos registrados, concentrados a lo largo de la costa"/></a>
 <h3><a href="https://kennethguerra3.github.io/casos/riesgos-peru-3d/">Riesgos del Perú en 3D</a></h3>
 <b>Problema.</b> Sismos, lluvias, dengue y temperatura del mar, cada uno en una institución distinta.<br/><br/>
-<b>Qué construí.</b> Un solo tablero sobre un mapa 3D, con la fuente y la fecha de cada dato.<br/><br/>
+<b>Qué construí.</b> Un solo dashboard sobre un mapa 3D, con la fuente y la fecha de cada dato.<br/><br/>
 <b>Comprobación.</b> Más de 25 900 sismos desde 1960 y cuatro actualizaciones programadas al día.</td>
 </tr>
 </table>
 
-## Primero la decisión, después el tablero
+## Primero la decisión, después el dashboard
 
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/practica-movil-dark.svg"/>
   <source media="(max-width: 600px)" srcset="./assets/practica-movil-light.svg"/>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/practica-dark.svg"/>
-  <img src="./assets/practica-light.svg" width="100%" alt="Tableros que se actualizan solos: tu equipo deja de armar el mismo reporte cada semana; conecto SAP HANA, SQL Server, Excel y APIs. Analítica comercial: qué se vende, dónde y cuánto reponer, con sell-in, sell-out, precios e inventario en un solo modelo. Inteligencia territorial: clientes en el mapa, zonas por potencial y rutas de venta para todo el país. Visualizaciones a medida: una planta, una flota o un territorio en 3D, con las mismas reglas de tu tablero"/>
+  <img src="./assets/practica-light.svg" width="100%" alt="Dashboards que se actualizan solos: tu equipo deja de armar el mismo reporte cada semana; conecto SAP HANA, SQL Server, Excel y APIs. Analítica comercial: qué se vende, dónde y cuánto reponer, con sell-in, sell-out, precios e inventario en un solo modelo. Inteligencia territorial: clientes en el mapa, zonas por potencial y rutas de venta para todo el país. Visualizaciones a medida: una planta, una flota o un territorio en 3D, con las mismas reglas de tu dashboard"/>
 </picture>
 
 ## Vengo del negocio, no del código
 
-Empecé en 2010 como analista comercial en una distribuidora. Hoy hago tableros para operación y mantenimiento en minería. Junto en un solo modelo lo que está repartido entre sistemas y archivos de Excel, y entrego tableros que tu equipo entiende sin ayuda.
+Empecé en 2010 como analista comercial en una distribuidora. Hoy hago dashboards para operación y mantenimiento en minería. Junto en un solo modelo lo que está repartido entre sistemas y archivos de Excel, y entrego dashboards que tu equipo entiende sin ayuda.
 
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/trayectoria-movil-dark.svg"/>
   <source media="(max-width: 600px)" srcset="./assets/trayectoria-movil-light.svg"/>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/trayectoria-dark.svg"/>
-  <img src="./assets/trayectoria-light.svg" width="100%" alt="Línea de tiempo de 2010 a 2026. 2010: analista comercial en una distribuidora de consumo masivo. 2016: empiezo WaryPos, mi punto de venta, y planifico rutas de venta nacionales con mapas. 2019: empiezo StatDeck, mi plataforma de BI y logística. 2022: publico mis primeros proyectos en Python. 2025: registro el dominio de Resumlo. 2026: empiezo en minería, con tableros en Power BI para operación y mantenimiento"/>
+  <img src="./assets/trayectoria-light.svg" width="100%" alt="Línea de tiempo de 2010 a 2026. 2010: analista comercial en una distribuidora de consumo masivo. 2016: empiezo WaryPos, mi punto de venta, y planifico rutas de venta nacionales con mapas. 2019: empiezo StatDeck, mi plataforma de BI y logística. 2022: publico mis primeros proyectos en Python. 2025: registro el dominio de Resumlo. 2026: empiezo en minería, con dashboards en Power BI para operación y mantenimiento"/>
 </picture>
 
 <a href="https://www.linkedin.com/in/kennethguerras">Trayectoria completa en LinkedIn</a>
@@ -57,7 +57,7 @@ Empecé en 2010 como analista comercial en una distribuidora. Hoy hago tableros 
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/productos-movil-dark.svg"/>
   <source media="(max-width: 600px)" srcset="./assets/productos-movil-light.svg"/>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/productos-dark.svg"/>
-  <img src="./assets/productos-light.svg" width="100%" alt="StatDeck: rutas, entregas y telemetría en un tablero. WaryPos: ventas, inventario y facturación SUNAT. WabaOmni: un WhatsApp para todo el equipo de ventas. Resumlo: agenda, pagos y asesorías desde un enlace. Finanzas PE: presupuestos y proyecciones en semáforo. En desarrollo: Khipu, un modelo de lenguaje en español que entreno desde cero"/>
+  <img src="./assets/productos-light.svg" width="100%" alt="StatDeck: rutas, entregas y telemetría en un dashboard. WaryPos: ventas, inventario y facturación SUNAT. WabaOmni: un WhatsApp para todo el equipo de ventas. Resumlo: agenda, pagos y asesorías desde un enlace. Finanzas PE: presupuestos y proyecciones en semáforo. En desarrollo: Khipu, un modelo de lenguaje en español que entreno desde cero"/>
 </picture>
 
 <p>Abrir:&nbsp;&nbsp; <a href="https://statdeck.lat/">StatDeck</a>&nbsp;&nbsp; <a href="https://www.warypos.com/">WaryPos</a>&nbsp;&nbsp; <a href="https://wabaomni.com/">WabaOmni</a>&nbsp;&nbsp; <a href="https://resumlo.com/">Resumlo</a>&nbsp;&nbsp; <a href="https://finanzaspe.up.railway.app/">Finanzas PE</a>&nbsp;&nbsp; <a href="https://kennethguerra3.github.io/khipu/">Khipu</a></p>
